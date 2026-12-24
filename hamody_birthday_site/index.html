@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160713">
+<title>حكاية حمودي ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--pink:#ff6b98;--rose:#ff2f70;--soft:#ffd7e3;--glass:#ffffff10}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Cairo,system-ui,sans-serif;color:#fff;background:radial-gradient(ellipse at 50% 0%,#4a102b 0%,#1c0715 45%,#09050b 100%);overflow-x:hidden}
+button,input{font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:50px 20px;position:relative}
+.wrap{width:min(900px,100%);margin:auto}
+.heart{font-size:68px;filter:drop-shadow(0 0 22px #ff2f70);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.14)}}
+h1{font-size:clamp(2.2rem,7vw,4.7rem);line-height:1.3;color:var(--pink);text-shadow:0 0 25px #ff2f7066;margin:14px 0}
+.lead{font-size:clamp(1rem,2.8vw,1.3rem);line-height:2;color:var(--soft);max-width:720px;margin:12px auto}
+.pill{display:inline-block;border:1px solid #ff6b9877;background:#ffffff0b;border-radius:999px;padding:12px 26px;color:#ffd0df;margin:20px 0;font-size:1.1rem}
+#counter{color:#ffd2e0;line-height:2;font-weight:800;margin:8px 0 20px}
+.btn{border:0;border-radius:999px;padding:13px 25px;background:linear-gradient(110deg,#ff2f70,#ff8aab);color:white;font-weight:800;cursor:pointer;box-shadow:0 8px 28px #ff2f7040;transition:.2s}
+.btn:hover{transform:translateY(-2px) scale(1.02)}
+section{padding:55px 18px}
+.card{max-width:780px;margin:22px auto;padding:clamp(22px,5vw,38px);border:1px solid #ff6b9844;border-radius:26px;background:var(--glass);box-shadow:0 15px 55px #0004;backdrop-filter:blur(12px);line-height:2.25;font-size:1.04rem}
+.card h2{color:var(--pink);margin:0 0 14px;font-size:1.6rem}
+.photo{display:block;width:min(100%,470px);max-height:650px;object-fit:cover;margin:18px auto;border-radius:22px;border:2px solid #ff8aab;box-shadow:0 12px 35px #ff2f7033}
+.songbox{text-align:center}
+audio{width:100%;margin-top:18px;accent-color:var(--rose)}
+.small{color:#ffc3d5;font-size:.92rem}
+footer{text-align:center;padding:35px 15px 50px;color:#ffb7cc}
+.hidden{display:none!important}
+#lockScreen{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at top,#54122f,#160713 60%,#080409)}
+.lock-card{width:min(420px,100%);padding:34px 25px;text-align:center;border:1px solid #ff6b98aa;border-radius:26px;background:#ffffff12;box-shadow:0 20px 70px #0008;backdrop-filter:blur(15px)}
+.lock-card .lockheart{font-size:58px}
+.lock-card h2{color:var(--pink);margin:10px 0}
+.lock-card p{line-height:2;color:var(--soft)}
+.lock-card input{width:100%;padding:14px;border:1px solid #ff8aab66;border-radius:14px;background:#fff;color:#30101f;text-align:center;font-size:1.2rem;letter-spacing:5px;outline:none}
+#error{color:#ff9ab7;min-height:28px;margin:10px 0 0}
+.floating{position:fixed;bottom:-35px;z-index:3;pointer-events:none;animation:floatUp linear forwards}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(330deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="lockScreen">
+  <div class="lock-card">
+    <div class="lockheart">🔐❤️</div>
+    <h2>مفاجأة مخصوص ليكي</h2>
+    <p>قبل ما تدخلي، اكتبي الباسورد السري بتاعنا 🥹</p>
+    <form id="unlockForm">
+      <input id="password" type="password" inputmode="numeric" autocomplete="off" placeholder="الباسورد" aria-label="الباسورد">
+      <button class="btn" type="submit" style="width:100%;margin-top:16px">افتحي المفاجأة ❤️</button>
+    </form>
+    <div id="error" role="status"></div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="heart">❤️</div>
+    <p class="small">هدية صغيرة من حمودي ليكي</p>
+    <h1>حكاية حمودي الـ19</h1>
+    <p class="lead">في يوم مميز زي ده، اتولد شخص نفسه يعيش عمره كله معاكي… وعشان إنتي أغلى حد عنده، عملك المفاجأة دي من قلبه 🥹</p>
+    <div class="pill">🎂 1 / 1 / 2027 — عيد ميلاد حمودي الـ19</div>
+    <div id="counter" aria-live="polite"></div>
+    <button class="btn" onclick="document.getElementById('love').scrollIntoView({behavior:'smooth'})">دوسي هنا يا حبيبتي ❤️</button>
+  </div>
+</header>
+
+<section id="love">
+  <div class="card">
+    <h2>💌 رسالة من حمودي ليكي</h2>
+    يا أجمل حاجة حصلتلي في حياتي ❤️<br>
+    عايز أقولك إن وجودك في حياتي مش حاجة عادية بالنسبالي، إنتي بقيتي جزء من يومي ومن تفكيري ومن كل أحلامي.<br>
+    يمكن أنا مش بعرف أعبّر كل يوم عن اللي جوايا، بس والله إنتي عندي بالدنيا كلها.<br>
+    أنا مش عايزك تكوني مجرد حبيبتي وخلاص، أنا عايزك تكوني مراتي وشريكة عمري.<br>
+    نفسي اليوم اللي أجيلك فيه وأطلب إيدك من أهلك، وأبقى واقف قدامهم وأنا فخور إني اخترتك إنتي.<br>
+    وعد مني ليكي إني هفضل أسعى عشان نكون مع بعض، وهعمل كل اللي أقدر عليه عشان أفرحك وأكون سند ليكي.<br>
+    مش هقولك إن حياتنا هتكون من غير مشاكل، بس هقولك إني مش هسيب إيدك وقت أي مشكلة.<br>
+    نفسي نكبر سوا ونحقق أحلامنا سوا، ونفتكر أيامنا دي وإحنا قاعدين جنب بعض.<br><br>
+    <strong style="color:#ff9ab7">بحبك يا أجمل نصيب ❤️<br>من حبيبك حمودي ❤️</strong>
+  </div>
+
+  <div class="card songbox">
+    <h2>🎵 أغنيتنا يا حبيبتي</h2>
+    <p>كل ما تسمعيها افتكري إن فيه قلب بيحبك وبيتمنى يكمل معاكي ❤️</p>
+    <button class="btn" id="playBtn" type="button">▶ شغّلي أغنيتنا يا حبيبتي ❤️</button>
+    <audio id="song" loop preload="metadata">
+      <source src="assets/love-song.mp3" type="audio/mpeg">
+      المتصفح مش قادر يشغل الملف الصوتي.
+    </audio>
+    <p class="small" id="songStatus">الأغنية هتبدأ لما تدوسي على الزرار 🎧</p>
+  </div>
+
+  <div class="card">
+    <h2>📸 صورة من حمودي</h2>
+    <img class="photo" src="assets/hamody-photo.webp" alt="صورة حمودي">
+    <p>ودي صورة صاحب المفاجأة… بس أحلى صورة لينا لسه مستنيين نعملها سوا ❤️</p>
+  </div>
+
+  <div class="card" style="text-align:center">
+    <h2>🎁 ولسه فيه كلام من القلب</h2>
+    <p>فيه وعد نفسي أحققه، مش مجرد كلام في رسالة…</p>
+    <button class="btn" id="surpriseBtn" type="button">افتحي المفاجأة 🎀</button>
+    <div id="surprise" class="hidden">
+      <h2 style="margin-top:22px">بحبك يا حبيبتي ❤️</h2>
+      أنا عندي 19 سنة، وأحلى حاجة أتمنى أبدأ بيها السنة الجديدة إنك تفضلي معايا في كل السنين اللي جاية.<br>
+      استنيني، لسه قدامنا حكاية كبيرة، ونفسي نهايتها تبقى بيت واحد بيجمعنا.<br><br>
+      <strong style="color:#ff9ab7">حمودي… وخطيبك المستقبلي بإذن الله 💍</strong>
+    </div>
+  </div>
+</section>
+<footer>صُنع بكل الحب بواسطة حمودي ❤️<br>01 . 01 . 2027<br>بداية سنة جديدة وحكاية حب مكملة ♾️</footer>
+
+<script>
+const lockScreen = document.getElementById('lockScreen');
+document.getElementById('unlockForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  if(document.getElementById('password').value === '112008'){
+    lockScreen.classList.add('hidden');
+    burstHearts(18);
+  } else {
+    document.getElementById('error').textContent = 'الباسورد مش صح، جربي تاني يا حبيبتي ❤️';
+  }
+});
+
+function updateCounter(){
+  const now = new Date();
+  const target = new Date(2027, 0, 1, 0, 0, 0);
+  const diff = Math.max(0, target - now);
+  const d = Math.floor(diff / 86400000);
+  const h = Math.floor(diff / 3600000) % 24;
+  const m = Math.floor(diff / 60000) % 60;
+  const s = Math.floor(diff / 1000) % 60;
+  document.getElementById('counter').textContent =
+    diff === 0 ? 'كل سنة وحمّودي طيب! 🎂❤️' :
+    `فاضل على عيد ميلاد حمودي: ${d} يوم و${h} ساعة و${m} دقيقة و${s} ثانية ❤️`;
+}
+updateCounter(); setInterval(updateCounter,1000);
+
+const song = document.getElementById('song');
+const playBtn = document.getElementById('playBtn');
+playBtn.addEventListener('click', async ()=>{
+  try {
+    if(song.paused){
+      await song.play();
+      playBtn.textContent = '❚❚ إيقاف الأغنية مؤقتًا';
+      document.getElementById('songStatus').textContent = 'الأغنية شغالة… ❤️';
+    } else {
+      song.pause();
+      playBtn.textContent = '▶ كمّلي أغنيتنا ❤️';
+      document.getElementById('songStatus').textContent = 'الأغنية متوقفة مؤقتًا';
+    }
+  } catch(err) {
+    document.getElementById('songStatus').textContent = 'مش قادر أشغل الأغنية. اتأكدي إن ملفها موجود جوه مجلد assets.';
+  }
+});
+song.addEventListener('ended', ()=>{playBtn.textContent='▶ شغّلي أغنيتنا يا حبيبتي ❤️';});
+document.getElementById('surpriseBtn').addEventListener('click', ()=>{
+  document.getElementById('surprise').classList.remove('hidden');
+  burstHearts(35);
+});
+function burstHearts(count){
+  const symbols=['❤️','💗','💕','💖','💘'];
+  for(let i=0;i<count;i++){
+    const el=document.createElement('span');
+    el.className='floating';
+    el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    el.style.left=Math.random()*100+'vw';
+    el.style.fontSize=(18+Math.random()*18)+'px';
+    el.style.animationDuration=(4+Math.random()*4)+'s';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),8500);
+  }
+}
+setInterval(()=>{if(!lockScreen.classList.contains('hidden')) return; burstHearts(1);},1800);
+</script>
+</body>
+</html>
